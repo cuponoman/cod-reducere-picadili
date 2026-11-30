@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [cod reducere Picadili](https://cuponoman.ro/magazin/picadili), [voucher Picadili](https://cuponoman.ro/magazin/picadili), [cupon Picadili](https://cuponoman.ro/magazin/picadili), [cod promotional Picadili](https://cuponoman.ro/magazin/picadili) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Cuvinte cheie: cupon, cod promotional, cod reducere, [voucher Picadili](https://cuponoman.ro/magazin/picadili) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
